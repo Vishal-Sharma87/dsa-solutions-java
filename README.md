@@ -929,10 +929,11 @@ Every solution here is documented the way you'd document production code — wit
 
 #### Reachability
 
-| Problem Name        | Topic                 | Difficulty | Time Complexity | Space Complexity | Solution Link                                                    |
-| :------------------ | :-------------------- | :--------- | :-------------- | :--------------- | :--------------------------------------------------------------- |
-| [LC55] Jump Game    | Greedy / Reachability | Medium     | `O(n)`          | `O(1)`           | [LC55JumpGame.java](./greedy/reachability/LC55JumpGame.java)     |
-| [LC45] Jump Game II | Greedy / Reachability | Medium     | `O(n)`          | `O(1)`           | [LC45JumpGameII.java](./greedy/reachability/LC45JumpGameII.java) |
+| Problem Name        | Topic                 | Difficulty | Time Complexity | Space Complexity | Solution Link                                                      |
+| :------------------ | :-------------------- | :--------- | :-------------- | :--------------- | :----------------------------------------------------------------- |
+| [LC55] Jump Game    | Greedy / Reachability | Medium     | `O(n)`          | `O(1)`           | [LC55JumpGame.java](./greedy/reachability/LC55JumpGame.java)       |
+| [LC45] Jump Game II | Greedy / Reachability | Medium     | `O(n)`          | `O(1)`           | [LC45JumpGameII.java](./greedy/reachability/LC45JumpGameII.java)   |
+| [LC134] Gas Station | Greedy / Reachability | Medium     | `O(n)`          | `O(1)`           | [LC134GasStation.java](./greedy/reachability/LC134GasStation.java) |
 
 <br>
 
